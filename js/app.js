@@ -114,7 +114,8 @@
     ddPlay: () => renderGuide("playwright"), ddSele: () => renderGuide("selenium"),
     ddCy: () => renderGuide("cypress"), ddJenkins: () => renderGuide("jenkins"),
     ddK8s: () => renderGuide("kubernetes"),
-    ddPerf: () => renderGuide("performance"), ddCicd: () => renderGuide("cicd") };
+    ddPerf: () => renderGuide("performance"), ddCicd: () => renderGuide("cicd"),
+    ddAerion: () => renderGuide("aerion") };
 
   /* ---------- DASHBOARD ---------- */
   function dashboard() {
@@ -186,6 +187,9 @@
         { view: "tools", icon: "🧰", title: "Tools & Tech", sub: `${n(toolsData.tools)} tools` },
         { view: "glossary", icon: "📒", title: "Glossary", sub: `${n(glossaryData.terms)} terms` },
         { view: "guide", icon: "📖", title: "Read the Guide", sub: "Full handbook" },
+      ]},
+      { group: "Target Role", items: [
+        { view: "ddAerion", icon: "🎯", title: "Aerion JD Prep", sub: "Job-description reading material" },
       ]},
       { group: "Deep Dives", items: [
         { view: "ddSql", icon: "🗄️", title: "SQL for QA", sub: "Deep dive" },
